@@ -1,0 +1,16 @@
+Model: Model 1 — Classical CNN (best_model.pth)
+
+              precision    recall  f1-score   support
+
+  Meningioma     0.7848    0.8611    0.8212        72
+      Glioma     0.9381    0.9579    0.9479       190
+   Pituitary     0.9588    0.9006    0.9288       181
+
+    accuracy                         0.9187       443
+   macro avg     0.8939    0.9065    0.8993       443
+weighted avg     0.9217    0.9187    0.9195       443
+
+Confusion Matrix:
+[[ 62   6   4]
+ [  5 182   3]
+ [ 12   6 163]]

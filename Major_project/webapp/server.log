@@ -1,0 +1,17 @@
+/home/anubhav/Desktop/gurnoor /server_data/keshav/lib/python3.12/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/anubhav/Desktop/gurnoor /server_data/keshav/lib/python3.12/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+INFO:     Started server process [86333]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+Loading model: best_model.pth...
+Loading model: cnn_qnn_best.pth...
+Loading model: cnn_qnn_best1.pth...
+Loading model: cnn_qnn_3layer_best.pth...
+INFO:     127.0.0.1:58330 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58332 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56034 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46822 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38064 - "POST /predict HTTP/1.1" 200 OK

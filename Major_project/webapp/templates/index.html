@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroQuantum - Brain Tumor Detection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --surface-color: rgba(20, 27, 45, 0.7);
+            --primary: #00e5ff;
+            --primary-glow: rgba(0, 229, 255, 0.4);
+            --accent: #7000ff;
+            --accent-glow: rgba(112, 0, 255, 0.4);
+            --text-main: #f0f0f5;
+            --text-muted: #8b92a5;
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --chatbot-bg: rgba(20, 27, 45, 0.9);
+            --user-msg-bg: rgba(0, 229, 255, 0.2);
+            --bot-msg-bg: rgba(112, 0, 255, 0.2);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+            background-image:
+                radial-gradient(circle at 15% 50%, rgba(112, 0, 255, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 85% 30%, rgba(0, 229, 255, 0.15) 0%, transparent 50%);
+            background-attachment: fixed;
+        }
+
+        header {
+            padding: 2rem;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+            letter-spacing: -1px;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            font-weight: 300;
+        }
+
+        .container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .glass-panel {
+            background: var(--surface-color);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 3rem;
+            width: 100%;
+            max-width: 600px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            margin-bottom: 2rem;
+        }
+
+        .input-group {
+            margin-bottom: 2rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.8rem;
+            font-weight: 500;
+            color: #d1d5db;
+        }
+
+        select {
+            width: 100%;
+            padding: 1rem 1.2rem;
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            color: white;
+            font-size: 1rem;
+            outline: none;
+            cursor: pointer;
+            transition: border-color 0.3s, box-shadow 0.3s;
+            appearance: none;
+        }
+
+        select:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px var(--primary-glow);
+        }
+
+        select option {
+            background-color: var(--bg-color);
+            color: white;
+        }
+
+        .upload-area {
+            border: 2px dashed var(--glass-border);
+            border-radius: 16px;
+            padding: 3rem 2rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            background: rgba(0, 0, 0, 0.1);
+        }
+
+        .upload-area:hover,
+        .upload-area.dragover {
+            border-color: var(--primary);
+            background: rgba(0, 229, 255, 0.05);
+        }
+
+        .upload-area input {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            cursor: pointer;
+        }
+
+        .upload-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .upload-text {
+            color: var(--text-main);
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .upload-subtext {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .btn-analyze {
+            width: 100%;
+            padding: 1.2rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: white;
+            background: linear-gradient(135deg, var(--accent), var(--primary));
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 1rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-analyze:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -5px rgba(0, 229, 255, 0.5);
+        }
+
+        .btn-analyze:active {
+            transform: translateY(0);
+        }
+
+        .btn-analyze:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        /* Inline Results Section */
+        #resultsSection {
+            display: none;
+            /* hidden by default */
+            width: 100%;
+            max-width: 1000px;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            animation: slideUp 0.5s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            .results-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .scan-preview {
+            background: var(--surface-color);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .scan-preview img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .metadata-list {
+            text-align: left;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 1rem;
+            border-radius: 12px;
+            margin-top: 1rem;
+        }
+
+        .meta-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .meta-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .meta-label {
+            color: var(--text-muted);
+        }
+
+        .meta-value {
+            color: white;
+            font-family: monospace;
+        }
+
+        .diagnosis-card {
+            background: var(--surface-color);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .result-title {
+            font-size: 1.5rem;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .result-tumor {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            background: linear-gradient(90deg, #ff007b, #ff7a00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .stats {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            text-align: left;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 1.5rem;
+            border-radius: 12px;
+        }
+
+        .stat-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .stat-label {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .stat-value {
+            font-weight: 600;
+            color: white;
+            font-size: 1.1rem;
+        }
+
+        /* Inline Loading */
+        #inlineLoader {
+            display: none;
+            width: 100%;
+            text-align: center;
+            padding: 3rem;
+        }
+
+        .loader-ring {
+            width: 60px;
+            height: 60px;
+            border: 3px solid rgba(0, 229, 255, 0.1);
+            border-radius: 50%;
+            border-top-color: var(--primary);
+            border-bottom-color: var(--accent);
+            animation: spin 1s linear infinite;
+            margin: 0 auto 1.5rem auto;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .loading-text {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--primary);
+            letter-spacing: 2px;
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 0.5;
+            }
+
+            50% {
+                opacity: 1;
+            }
+        }
+
+        /* Chatbot CSS */
+        #chatbotSection {
+            display: none;
+            width: 100%;
+            max-width: 1000px;
+            margin-top: 2rem;
+            animation: slideUp 0.5s ease;
+        }
+        
+        .chat-container {
+            background: var(--chatbot-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            height: 400px;
+            overflow: hidden;
+        }
+
+        .chat-header {
+            padding: 1rem 1.5rem;
+            background: rgba(0, 0, 0, 0.3);
+            border-bottom: 1px solid var(--glass-border);
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chat-title-span {
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .chat-messages {
+            flex: 1;
+            padding: 1.5rem;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .message {
+            max-width: 80%;
+            padding: 0.8rem 1.2rem;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            line-height: 1.4;
+            animation: slideUp 0.2s ease;
+        }
+
+        .msg-user {
+            align-self: flex-end;
+            background: var(--user-msg-bg);
+            border-bottom-right-radius: 2px;
+        }
+
+        .msg-bot {
+            align-self: flex-start;
+            background: var(--bot-msg-bg);
+            border-bottom-left-radius: 2px;
+        }
+
+        .chat-input-area {
+            display: flex;
+            padding: 1rem;
+            background: rgba(0, 0, 0, 0.2);
+            border-top: 1px solid var(--glass-border);
+            gap: 0.5rem;
+        }
+
+        .chat-input-area input {
+            flex: 1;
+            padding: 0.8rem 1rem;
+            border-radius: 20px;
+            border: 1px solid var(--glass-border);
+            background: rgba(255, 255, 255, 0.05);
+            color: white;
+            outline: none;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .chat-input-area input:focus {
+            border-color: var(--primary);
+        }
+
+        .chat-input-area button {
+            padding: 0.8rem 1.5rem;
+            border-radius: 20px;
+            border: none;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        .chat-input-area button:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>NeuroQuantum</h1>
+        <p>Advanced MRI Analysis powered by Hybrid Quantum Neural Networks</p>
+    </header>
+
+    <div class="container">
+        <!-- Input Form -->
+        <div class="glass-panel">
+            <form id="uploadForm">
+                <div class="input-group">
+                    <label>Inference Architecture Model</label>
+                    <select id="modelSelect" name="model_select">
+                        <option value="best_model.pth">best_model.pth (Classical ResNet18)</option>
+                        <option value="cnn_qnn_best.pth">cnn_qnn_best.pth (Hybrid 2-Layer QNN)</option>
+                        <option value="cnn_qnn_best1.pth">cnn_qnn_best1.pth (Hybrid 2-Layer QNN v2)</option>
+                        <option value="cnn_qnn_3layer_best.pth" selected>cnn_qnn_3layer_best.pth (Hybrid 3-Layer QNN)
+                        </option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Upload MRI Scan (.mat file)</label>
+                    <div class="upload-area" id="dropZone">
+                        <span class="upload-icon">🧠</span>
+                        <div class="upload-text">Drag & drop your .mat file here</div>
+                        <div class="upload-subtext" id="fileName">or click to browse</div>
+                        <input type="file" id="fileInput" name="file" accept=".mat" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-analyze" id="analyzeBtn" disabled>Process Scan</button>
+            </form>
+        </div>
+
+        <!-- Loading Indicator -->
+        <div id="inlineLoader">
+            <div class="loader-ring"></div>
+            <div class="loading-text">QUANTUM INFERENCE IN PROGRESS...</div>
+        </div>
+
+        <!-- Inline Results -->
+        <div id="resultsSection" style="display: none; flex-direction: column; align-items: center; width: 100%;">
+            <div class="results-grid">
+
+                <!-- Left Column: Scan & Metadata -->
+                <div class="scan-preview">
+                    <h3 style="margin-bottom: 1rem; color: var(--text-muted); font-size: 1.1rem;">Scan Preview</h3>
+                    <img id="mriImage" src="" alt="MRI Scan">
+                    <div class="metadata-list" id="metadataContainer">
+                        <!-- populated via JS -->
+                    </div>
+                </div>
+
+                <!-- Right Column: Diagnosis -->
+                <div class="diagnosis-card">
+                    <div class="result-title">Diagnosis Overview</div>
+                    <div class="result-tumor" id="predClass">Glioma</div>
+
+                    <div class="stats">
+                        <div class="stat-row">
+                            <span class="stat-label">Confidence Score</span>
+                            <span class="stat-value" id="predConf">99.8%</span>
+                        </div>
+                        <div class="stat-row">
+                            <span class="stat-label">Inference Time</span>
+                            <span class="stat-value" id="infTime">145ms</span>
+                        </div>
+                        <div class="stat-row"
+                            style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.1);">
+                            <span class="stat-label" style="font-size: 0.8rem;">Other Probabilities</span>
+                        </div>
+                        <div id="otherProbs" style="font-size: 0.85rem; color: var(--text-muted);">
+                            <!-- populated via JS -->
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- Chatbot Section -->
+            <div id="chatbotSection">
+                <div class="chat-container">
+                    <div class="chat-header">
+                        <span><span class="chat-title-span" id="chatTitle">Tumor</span> Assistant</span>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">MMR Engine Active</span>
+                    </div>
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message msg-bot">Hello! I am your AI assistant specialized in this diagnosis. Feel free to ask me any questions based on the prediction.</div>
+                    </div>
+                    <form class="chat-input-area" id="chatForm">
+                        <input type="text" id="chatInput" placeholder="Ask a question..." autocomplete="off" required>
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+            </div>
+            
+        </div>
+
+    </div>
+
+    <script>
+        const dropZone = document.getElementById('dropZone');
+        const fileInput = document.getElementById('fileInput');
+        const fileNameDisplay = document.getElementById('fileName');
+        const analyzeBtn = document.getElementById('analyzeBtn');
+        const uploadForm = document.getElementById('uploadForm');
+
+        const inlineLoader = document.getElementById('inlineLoader');
+        const resultsSection = document.getElementById('resultsSection');
+
+        // Drag & Drop visual logic
+        ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+            dropZone.addEventListener(eventName, preventDefaults, false);
+        });
+
+        function preventDefaults(e) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+
+        ['dragenter', 'dragover'].forEach(eventName => {
+            dropZone.addEventListener(eventName, () => dropZone.classList.add('dragover'), false);
+        });
+
+        ['dragleave', 'drop'].forEach(eventName => {
+            dropZone.addEventListener(eventName, () => dropZone.classList.remove('dragover'), false);
+        });
+
+        dropZone.addEventListener('drop', handleDrop, false);
+
+        function handleDrop(e) {
+            let dt = e.dataTransfer;
+            let files = dt.files;
+            handleFiles(files);
+        }
+
+        fileInput.addEventListener('change', function () {
+            handleFiles(this.files);
+        });
+
+        function handleFiles(files) {
+            if (files.length > 0) {
+                const file = files[0];
+                if (!file.name.endsWith('.mat')) {
+                    alert('Please select a valid .mat file.');
+                    return;
+                }
+
+                // Using DataTransfer to programmatically set the fileInput
+                const dt = new DataTransfer();
+                dt.items.add(file);
+                fileInput.files = dt.files;
+
+                fileNameDisplay.textContent = file.name;
+                fileNameDisplay.style.color = 'var(--primary)';
+                analyzeBtn.disabled = false;
+
+                // Hide results if we select a new file
+                resultsSection.style.display = 'none';
+            }
+        }
+
+        uploadForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const formData = new FormData(uploadForm);
+
+            // Show inline loader, hide previous results
+            resultsSection.style.display = 'none';
+            inlineLoader.style.display = 'block';
+            analyzeBtn.disabled = true;
+
+            try {
+                const response = await fetch('/predict', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                if (!response.ok) {
+                    const err = await response.json();
+                    throw new Error(err.error || 'Server error occurred');
+                }
+
+                const data = await response.json();
+
+                // Update Image
+                document.getElementById('mriImage').src = "data:image/png;base64," + data.image_base64;
+
+                // Update Metadata
+                const metaContainer = document.getElementById('metadataContainer');
+                metaContainer.innerHTML = '';
+                for (const [key, value] of Object.entries(data.metadata)) {
+                    metaContainer.innerHTML += `
+                        <div class="meta-item">
+                            <span class="meta-label">${key}</span>
+                            <span class="meta-value">${value}</span>
+                        </div>
+                    `;
+                }
+
+                // Update Prediction UI
+                document.getElementById('predClass').textContent = data.prediction;
+
+                // Colors based on tumor type
+                const tumorEl = document.getElementById('predClass');
+                if (data.prediction === "Meningioma") {
+                    tumorEl.style.background = "linear-gradient(90deg, #00e5ff, #0051ff)";
+                } else if (data.prediction === "Glioma") {
+                    tumorEl.style.background = "linear-gradient(90deg, #ff007b, #ff7a00)";
+                } else {
+                    tumorEl.style.background = "linear-gradient(90deg, #7000ff, #b600ff)";
+                }
+                tumorEl.style.webkitBackgroundClip = "text";
+
+                document.getElementById('predConf').textContent = data.confidence + '%';
+                document.getElementById('infTime').textContent = data.inference_time_ms + 'ms';
+
+                // Other probs
+                const otherProbsContainer = document.getElementById('otherProbs');
+                otherProbsContainer.innerHTML = '';
+                for (const [key, value] of Object.entries(data.probabilities)) {
+                    if (key !== data.prediction) {
+                        otherProbsContainer.innerHTML += `
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                                <span>${key}</span>
+                                <span>${value}%</span>
+                            </div>
+                         `;
+                    }
+                }
+
+                // Setup chatbot mapping
+                document.getElementById('chatTitle').textContent = data.prediction;
+                document.getElementById('chatbotSection').style.display = 'block';
+                
+                // Switch UI Views
+                inlineLoader.style.display = 'none';
+                resultsSection.style.display = 'flex'; // Use flex for results section to align items
+
+            } catch (error) {
+                alert('Analysis failed: ' + error.message);
+                inlineLoader.style.display = 'none';
+            } finally {
+                analyzeBtn.disabled = false;
+            }
+        });
+        
+        // Chatbot Interactivity
+        const chatForm = document.getElementById('chatForm');
+        const chatInput = document.getElementById('chatInput');
+        const chatMessages = document.getElementById('chatMessages');
+        
+        function appendMessage(sender, text) {
+            const msgDiv = document.createElement('div');
+            msgDiv.classList.add('message');
+            msgDiv.classList.add(sender === 'user' ? 'msg-user' : 'msg-bot');
+            msgDiv.textContent = text;
+            chatMessages.appendChild(msgDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        chatForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const text = chatInput.value.trim();
+            if (!text) return;
+            
+            appendMessage('user', text);
+            chatInput.value = '';
+            
+            const currentPredictedType = document.getElementById('predClass').textContent;
+            
+            // Temporary typing indicator
+            const typingDiv = document.createElement('div');
+            typingDiv.classList.add('message', 'msg-bot');
+            typingDiv.textContent = "...";
+            typingDiv.style.opacity = 0.5;
+            chatMessages.appendChild(typingDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+
+            try {
+                const chatRes = await fetch('/chat', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        query: text,
+                        tumor_type: currentPredictedType
+                    })
+                });
+
+                chatMessages.removeChild(typingDiv);
+                
+                if (!chatRes.ok) {
+                    appendMessage('bot', 'Error communicating with the chat engine.');
+                    return;
+                }
+                
+                const chatData = await chatRes.json();
+                appendMessage('bot', chatData.answer || 'No answer found.');
+                
+            } catch (error) {
+                chatMessages.removeChild(typingDiv);
+                appendMessage('bot', 'Failed to fetch response: ' + error.message);
+            }
+        });
+
+    </script>
+</body>
+
+</html>

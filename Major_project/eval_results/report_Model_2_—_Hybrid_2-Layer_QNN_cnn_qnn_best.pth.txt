@@ -1,0 +1,16 @@
+Model: Model 2 — Hybrid 2-Layer QNN (cnn_qnn_best.pth)
+
+              precision    recall  f1-score   support
+
+  Meningioma     0.7500    0.8750    0.8077        72
+      Glioma     0.8670    0.9263    0.8957       190
+   Pituitary     0.9808    0.8453    0.9080       181
+
+    accuracy                         0.8849       443
+   macro avg     0.8659    0.8822    0.8705       443
+weighted avg     0.8945    0.8849    0.8864       443
+
+Confusion Matrix:
+[[ 63   7   2]
+ [ 13 176   1]
+ [  8  20 153]]

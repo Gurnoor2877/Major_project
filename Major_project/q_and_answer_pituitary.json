@@ -1,0 +1,644 @@
+{
+  "pituitary_tumor_faq": [
+    {
+      "id": 1,
+      "category": "diagnosis",
+      "question": "What is a pituitary tumor?",
+      "user_variations": [
+        "What exactly is a pituitary tumor?",
+        "Can you explain what a pituitary tumor is?",
+        "What does pituitary tumor mean?",
+        "What type of tumor grows in the pituitary gland?"
+      ],
+      "answer": "A pituitary tumor is an abnormal growth in the pituitary gland, a small gland at the base of the brain that controls many hormones in the body."
+    },
+    {
+      "id": 2,
+      "category": "diagnosis",
+      "question": "Is a pituitary tumor cancer?",
+      "user_variations": [
+        "Is pituitary tumor cancerous?",
+        "Are pituitary tumors malignant?",
+        "Is pituitary tumor dangerous?",
+        "Is pituitary tumor a brain cancer?"
+      ],
+      "answer": "Most pituitary tumors are benign, meaning they are not cancer. However, they can still cause health problems by affecting hormone levels or pressing on nearby structures."
+    },
+    {
+      "id": 3,
+      "category": "diagnosis",
+      "question": "Where is the pituitary gland located?",
+      "user_variations": [
+        "Where is the pituitary gland in the brain?",
+        "Where is pituitary gland found?",
+        "Which part of the brain has the pituitary gland?",
+        "What is the location of pituitary gland?"
+      ],
+      "answer": "The pituitary gland is located at the base of the brain, just below the hypothalamus and behind the nose."
+    },
+    {
+      "id": 4,
+      "category": "diagnosis",
+      "question": "What does the pituitary gland do?",
+      "user_variations": [
+        "What is the function of pituitary gland?",
+        "Why is the pituitary gland important?",
+        "What hormones does the pituitary control?",
+        "What role does the pituitary gland play?"
+      ],
+      "answer": "The pituitary gland controls many hormones that regulate growth, metabolism, stress response, reproduction, and other body functions."
+    },
+    {
+      "id": 5,
+      "category": "diagnosis",
+      "question": "What causes pituitary tumors?",
+      "user_variations": [
+        "Why do pituitary tumors develop?",
+        "What causes tumors in pituitary gland?",
+        "Why do people get pituitary tumors?",
+        "What increases risk of pituitary tumor?"
+      ],
+      "answer": "The exact cause is often unknown, but genetic factors or certain inherited conditions may increase risk."
+    },
+    {
+      "id": 6,
+      "category": "diagnosis",
+      "question": "How common are pituitary tumors?",
+      "user_variations": [
+        "Are pituitary tumors rare?",
+        "How often do pituitary tumors occur?",
+        "Are pituitary tumors common?",
+        "How many people get pituitary tumors?"
+      ],
+      "answer": "Pituitary tumors are relatively common and many are discovered incidentally during brain imaging for other conditions."
+    },
+    {
+      "id": 7,
+      "category": "diagnosis",
+      "question": "How do doctors diagnose pituitary tumors?",
+      "user_variations": [
+        "How are pituitary tumors detected?",
+        "What tests diagnose pituitary tumors?",
+        "How do doctors check pituitary gland tumors?",
+        "How is pituitary tumor confirmed?"
+      ],
+      "answer": "Doctors diagnose pituitary tumors using MRI scans, blood tests to measure hormone levels, and sometimes vision tests."
+    },
+    {
+      "id": 8,
+      "category": "diagnosis",
+      "question": "Why are hormone tests done for pituitary tumors?",
+      "user_variations": [
+        "Why do doctors check hormones?",
+        "What hormone tests are used?",
+        "Do pituitary tumors affect hormones?",
+        "Why test hormone levels?"
+      ],
+      "answer": "Hormone tests help doctors determine whether the tumor is producing excess hormones or interfering with normal hormone production."
+    },
+    {
+      "id": 9,
+      "category": "diagnosis",
+      "question": "What is an MRI scan used for?",
+      "user_variations": [
+        "Why do doctors use MRI for pituitary tumors?",
+        "What does MRI show in pituitary tumor?",
+        "How does MRI detect pituitary tumor?",
+        "Why MRI is important for pituitary tumor?"
+      ],
+      "answer": "MRI scans provide detailed images of the pituitary gland and help doctors see the size and location of the tumor."
+    },
+    {
+      "id": 10,
+      "category": "diagnosis",
+      "question": "What is a pituitary adenoma?",
+      "user_variations": [
+        "What does pituitary adenoma mean?",
+        "Is adenoma a pituitary tumor?",
+        "What type of tumor is pituitary adenoma?",
+        "Are most pituitary tumors adenomas?"
+      ],
+      "answer": "Most pituitary tumors are called pituitary adenomas, which are benign tumors that develop from hormone producing cells in the pituitary gland."
+    },
+
+    {
+      "id": 11,
+      "category": "symptoms",
+      "question": "What symptoms can pituitary tumors cause?",
+      "user_variations": [
+        "What are signs of pituitary tumor?",
+        "How do pituitary tumors affect the body?",
+        "What problems do pituitary tumors cause?",
+        "What symptoms should I watch for?"
+      ],
+      "answer": "Symptoms may include headaches, vision problems, fatigue, hormonal changes, and changes in growth or reproduction."
+    },
+
+    {
+      "id": 12,
+      "category": "symptoms",
+      "question": "Can pituitary tumors cause headaches?",
+      "user_variations": [
+        "Do pituitary tumors cause headaches?",
+        "Why do pituitary tumors cause headaches?",
+        "Are headaches common with pituitary tumor?",
+        "Can brain tumors cause head pain?"
+      ],
+      "answer": "Yes. Pituitary tumors can cause headaches due to pressure on surrounding tissues."
+    },
+
+    {
+      "id": 13,
+      "category": "symptoms",
+      "question": "Can pituitary tumors affect vision?",
+      "user_variations": [
+        "Do pituitary tumors cause vision problems?",
+        "Why does pituitary tumor affect eyesight?",
+        "Can pituitary tumors damage optic nerves?",
+        "Do pituitary tumors cause blurry vision?"
+      ],
+      "answer": "Yes. Large tumors may press on the optic nerves and cause vision loss or blurred vision."
+    },
+
+    {
+      "id": 14,
+      "category": "symptoms",
+      "question": "Can pituitary tumors affect hormones?",
+      "user_variations": [
+        "Do pituitary tumors change hormone levels?",
+        "How do pituitary tumors affect hormones?",
+        "Can pituitary tumors cause hormonal imbalance?",
+        "Do pituitary tumors affect body hormones?"
+      ],
+      "answer": "Yes. Some tumors produce excess hormones while others reduce hormone production."
+    },
+
+    {
+      "id": 15,
+      "category": "symptoms",
+      "question": "Can pituitary tumors cause fatigue?",
+      "user_variations": [
+        "Why do pituitary tumor patients feel tired?",
+        "Does pituitary tumor cause fatigue?",
+        "Is tiredness common with pituitary tumor?",
+        "Can hormone imbalance cause fatigue?"
+      ],
+      "answer": "Hormone changes caused by pituitary tumors can lead to fatigue and weakness."
+    },
+
+    {
+      "id": 16,
+      "category": "treatment",
+      "question": "How are pituitary tumors treated?",
+      "user_variations": [
+        "What treatments exist for pituitary tumors?",
+        "How do doctors treat pituitary tumors?",
+        "What therapy is used for pituitary tumors?",
+        "What treatment options are available?"
+      ],
+      "answer": "Treatment may include medication, surgery, radiation therapy, or careful monitoring."
+    },
+
+    {
+      "id": 17,
+      "category": "treatment",
+      "question": "Is surgery used for pituitary tumors?",
+      "user_variations": [
+        "Do doctors remove pituitary tumors with surgery?",
+        "Is pituitary tumor surgery common?",
+        "Can surgeons remove pituitary tumors?",
+        "What surgery treats pituitary tumors?"
+      ],
+      "answer": "Surgery is often used to remove pituitary tumors, usually through the nose using a minimally invasive technique."
+    },
+
+    {
+      "id": 18,
+      "category": "treatment",
+      "question": "What is transsphenoidal surgery?",
+      "user_variations": [
+        "What is transsphenoidal pituitary surgery?",
+        "How is pituitary surgery performed?",
+        "Is pituitary tumor removed through the nose?",
+        "What technique is used for pituitary tumor surgery?"
+      ],
+      "answer": "Transsphenoidal surgery removes the tumor through the nose and sinus cavity without opening the skull."
+    },
+
+    {
+      "id": 19,
+      "category": "treatment",
+      "question": "Is radiation therapy used for pituitary tumors?",
+      "user_variations": [
+        "Do pituitary tumor patients need radiation?",
+        "Why use radiation for pituitary tumor?",
+        "Does radiation treat pituitary tumors?",
+        "When is radiation recommended?"
+      ],
+      "answer": "Radiation therapy may be used if the tumor cannot be completely removed or returns after surgery."
+    },
+
+    {
+      "id": 20,
+      "category": "medication",
+      "question": "Are medications used for pituitary tumors?",
+      "user_variations": [
+        "Can medicines treat pituitary tumors?",
+        "What drugs treat pituitary tumors?",
+        "Do doctors prescribe medication?",
+        "Can drugs control hormone producing tumors?"
+      ],
+      "answer": "Certain medications can control hormone producing tumors and reduce symptoms."
+    },
+
+    {
+      "id": 21,
+      "category": "medication",
+      "question": "What drugs treat prolactinoma?",
+      "user_variations": [
+        "How is prolactinoma treated?",
+        "What medication lowers prolactin?",
+        "What drugs treat pituitary prolactin tumors?",
+        "Is cabergoline used for prolactinoma?"
+      ],
+      "answer": "Medications such as cabergoline or bromocriptine are commonly used to treat prolactin producing tumors."
+    },
+
+    {
+      "id": 22,
+      "category": "symptoms",
+      "question": "What is prolactinoma?",
+      "user_variations": [
+        "What is prolactin tumor?",
+        "What does prolactinoma mean?",
+        "What type of pituitary tumor produces prolactin?",
+        "Is prolactinoma common?"
+      ],
+      "answer": "Prolactinoma is a pituitary tumor that produces too much prolactin hormone."
+    },
+
+    {
+      "id": 23,
+      "category": "symptoms",
+      "question": "Can pituitary tumors affect fertility?",
+      "user_variations": [
+        "Can pituitary tumors cause infertility?",
+        "Do pituitary tumors affect pregnancy?",
+        "Does prolactinoma affect fertility?",
+        "Can hormones from tumors affect reproduction?"
+      ],
+      "answer": "Yes. Hormone changes from pituitary tumors can affect fertility and reproductive health."
+    },
+
+    {
+      "id": 24,
+      "category": "symptoms",
+      "question": "Can pituitary tumors affect growth?",
+      "user_variations": [
+        "Do pituitary tumors affect height?",
+        "Can pituitary tumors cause gigantism?",
+        "Does pituitary tumor affect growth hormone?",
+        "Can pituitary tumors cause abnormal growth?"
+      ],
+      "answer": "Yes. Some tumors produce excess growth hormone which may cause conditions such as gigantism or acromegaly."
+    },
+
+    {
+      "id": 25,
+      "category": "symptoms",
+      "question": "What is acromegaly?",
+      "user_variations": [
+        "What disease causes enlarged hands and feet?",
+        "What does acromegaly mean?",
+        "Is acromegaly related to pituitary tumors?",
+        "Why do some tumors cause acromegaly?"
+      ],
+      "answer": "Acromegaly is a condition caused by excess growth hormone, often due to a pituitary tumor."
+    },
+
+    {
+      "id": 26,
+      "category": "lifestyle",
+      "question": "Can patients exercise with pituitary tumors?",
+      "user_variations": [
+        "Is exercise safe with pituitary tumor?",
+        "Can patients stay active?",
+        "Should pituitary patients exercise?",
+        "Is physical activity allowed?"
+      ],
+      "answer": "Light to moderate exercise is usually safe but patients should follow their doctor's advice."
+    },
+
+    {
+      "id": 27,
+      "category": "diet",
+      "question": "Is there a special diet for pituitary tumors?",
+      "user_variations": [
+        "What should pituitary tumor patients eat?",
+        "Is diet important for pituitary tumors?",
+        "Does food affect hormone tumors?",
+        "Can diet help pituitary tumor patients?"
+      ],
+      "answer": "A balanced healthy diet helps maintain energy and overall health during treatment."
+    },
+
+    {
+      "id": 28,
+      "category": "lifestyle",
+      "question": "Can pituitary tumor patients work normally?",
+      "user_variations": [
+        "Can patients return to work?",
+        "Is working possible with pituitary tumor?",
+        "Can life return to normal?",
+        "Can patients continue daily activities?"
+      ],
+      "answer": "Many patients continue working depending on symptoms and treatment."
+    },
+
+    {
+      "id": 29,
+      "category": "recovery",
+      "question": "How long does recovery take after surgery?",
+      "user_variations": [
+        "How long is recovery after pituitary surgery?",
+        "How many weeks to recover?",
+        "When do patients feel normal?",
+        "How long after pituitary tumor removal?"
+      ],
+      "answer": "Recovery time varies but many patients recover within several weeks."
+    },
+
+    {
+      "id": 30,
+      "category": "monitoring",
+      "question": "Do patients need regular follow up scans?",
+      "user_variations": [
+        "How often are MRIs done?",
+        "Do pituitary tumors need monitoring?",
+        "Why follow up scans needed?",
+        "How do doctors track tumors?"
+      ],
+      "answer": "Doctors monitor pituitary tumors with regular MRI scans and hormone tests."
+    },
+
+    {
+      "id": 31,
+      "category": "general",
+      "question": "Can pituitary tumors come back?",
+      "user_variations": [
+        "Can pituitary tumors recur?",
+        "Do pituitary tumors grow again?",
+        "Is recurrence common?",
+        "Can tumors return after surgery?"
+      ],
+      "answer": "Some pituitary tumors may recur, so regular follow up is important."
+    },
+
+    {
+      "id": 32,
+      "category": "general",
+      "question": "Are pituitary tumors hereditary?",
+      "user_variations": [
+        "Do pituitary tumors run in families?",
+        "Can pituitary tumors be inherited?",
+        "Is pituitary tumor genetic?",
+        "Do genes cause pituitary tumors?"
+      ],
+      "answer": "Most pituitary tumors are not inherited but some rare genetic conditions may increase risk."
+    },
+
+    {
+      "id": 33,
+      "category": "symptoms",
+      "question": "Can pituitary tumors cause weight changes?",
+      "user_variations": [
+        "Do pituitary tumors cause weight gain?",
+        "Why do hormone tumors affect weight?",
+        "Can pituitary tumors cause obesity?",
+        "Do hormones affect body weight?"
+      ],
+      "answer": "Hormone imbalance caused by pituitary tumors can affect metabolism and body weight."
+    },
+
+    {
+      "id": 34,
+      "category": "symptoms",
+      "question": "Can pituitary tumors affect mood?",
+      "user_variations": [
+        "Do pituitary tumors cause depression?",
+        "Can hormone imbalance affect mood?",
+        "Do tumors affect emotions?",
+        "Can pituitary tumors cause anxiety?"
+      ],
+      "answer": "Hormone imbalances may lead to mood changes such as depression or anxiety."
+    },
+
+    {
+      "id": 35,
+      "category": "mental_health",
+      "question": "What is scanxiety?",
+      "user_variations": [
+        "Why do scans cause anxiety?",
+        "What does scanxiety mean?",
+        "Why are patients nervous before MRI?",
+        "Is anxiety common before results?"
+      ],
+      "answer": "Scanxiety refers to stress patients feel when waiting for imaging results."
+    },
+
+    {
+      "id": 36,
+      "category": "general",
+      "question": "Do phones cause pituitary tumors?",
+      "user_variations": [
+        "Can mobile phones cause brain tumors?",
+        "Is phone radiation dangerous?",
+        "Do phones increase tumor risk?",
+        "Are phones linked to pituitary tumors?"
+      ],
+      "answer": "There is no strong scientific evidence linking mobile phone use to pituitary tumors."
+    },
+
+    {
+      "id": 37,
+      "category": "lifestyle",
+      "question": "Can patients travel after treatment?",
+      "user_variations": [
+        "Is flying safe after pituitary surgery?",
+        "Can pituitary patients travel?",
+        "When can patients travel again?",
+        "Are there travel restrictions?"
+      ],
+      "answer": "Patients should consult their doctor before traveling soon after surgery."
+    },
+
+    {
+      "id": 38,
+      "category": "lifestyle",
+      "question": "Can alcohol be consumed during treatment?",
+      "user_variations": [
+        "Is alcohol safe with pituitary tumor?",
+        "Can patients drink alcohol?",
+        "Does alcohol affect hormones?",
+        "Should alcohol be avoided?"
+      ],
+      "answer": "Patients should consult their doctor since alcohol may interact with medications."
+    },
+
+    {
+      "id": 39,
+      "category": "diet",
+      "question": "Are supplements helpful?",
+      "user_variations": [
+        "Should pituitary tumor patients take vitamins?",
+        "Are supplements safe?",
+        "Do vitamins help recovery?",
+        "Can supplements improve health?"
+      ],
+      "answer": "Supplements may support nutrition but should only be taken under medical guidance."
+    },
+
+    {
+      "id": 40,
+      "category": "recovery",
+      "question": "Is fatigue common after treatment?",
+      "user_variations": [
+        "Why am I tired after surgery?",
+        "Is fatigue normal?",
+        "Do pituitary patients feel tired?",
+        "How long does fatigue last?"
+      ],
+      "answer": "Fatigue can occur after treatment and usually improves gradually."
+    },
+
+    {
+      "id": 41,
+      "category": "prognosis",
+      "question": "What affects pituitary tumor prognosis?",
+      "user_variations": [
+        "What affects recovery?",
+        "What determines outcome?",
+        "What factors affect survival?",
+        "Why do outcomes differ?"
+      ],
+      "answer": "Tumor size, hormone activity, and treatment response affect prognosis."
+    },
+
+    {
+      "id": 42,
+      "category": "general",
+      "question": "Are pituitary tumors life threatening?",
+      "user_variations": [
+        "Can pituitary tumors be fatal?",
+        "Are pituitary tumors dangerous?",
+        "Do pituitary tumors affect life expectancy?",
+        "Are they serious?"
+      ],
+      "answer": "Most pituitary tumors are treatable and rarely life threatening."
+    },
+
+    {
+      "id": 43,
+      "category": "diagnosis",
+      "question": "Can pituitary tumors be detected early?",
+      "user_variations": [
+        "Is early detection possible?",
+        "Can doctors find tumors early?",
+        "Do symptoms appear early?",
+        "How early can tumors be detected?"
+      ],
+      "answer": "Some tumors are detected early through hormone tests or imaging scans."
+    },
+
+    {
+      "id": 44,
+      "category": "monitoring",
+      "question": "Why are follow up visits important?",
+      "user_variations": [
+        "Why see doctor regularly?",
+        "Why follow up scans needed?",
+        "Why do doctors monitor patients?",
+        "Why are checkups important?"
+      ],
+      "answer": "Follow up visits help detect recurrence and monitor hormone levels."
+    },
+
+    {
+      "id": 45,
+      "category": "mental_health",
+      "question": "Can pituitary tumors affect mental health?",
+      "user_variations": [
+        "Do tumors affect emotions?",
+        "Can pituitary tumors cause anxiety?",
+        "Does hormone imbalance affect mood?",
+        "Do patients feel depressed?"
+      ],
+      "answer": "Hormone changes and stress from illness may affect emotional wellbeing."
+    },
+
+    {
+      "id": 46,
+      "category": "lifestyle",
+      "question": "Is smoking harmful for pituitary patients?",
+      "user_variations": [
+        "Should pituitary patients avoid smoking?",
+        "Does smoking affect hormones?",
+        "Is smoking dangerous during treatment?",
+        "Does tobacco affect recovery?"
+      ],
+      "answer": "Smoking may negatively affect overall health and recovery."
+    },
+
+    {
+      "id": 47,
+      "category": "diet",
+      "question": "Should salt intake be controlled?",
+      "user_variations": [
+        "Is salt bad for hormone patients?",
+        "Should pituitary patients limit salt?",
+        "Does sodium affect swelling?",
+        "Is low salt diet recommended?"
+      ],
+      "answer": "Balanced salt intake is recommended, especially if medications affect fluid balance."
+    },
+
+    {
+      "id": 48,
+      "category": "lifestyle",
+      "question": "Can patients return to normal life?",
+      "user_variations": [
+        "Can life return to normal after treatment?",
+        "Can patients live normally?",
+        "Is recovery possible?",
+        "Can people resume normal routines?"
+      ],
+      "answer": "Many patients return to normal life after treatment and proper follow up care."
+    },
+
+    {
+      "id": 49,
+      "category": "monitoring",
+      "question": "Why track symptoms at home?",
+      "user_variations": [
+        "Should patients record symptoms?",
+        "Is symptom tracking useful?",
+        "Why keep health journal?",
+        "Why track headaches or fatigue?"
+      ],
+      "answer": "Tracking symptoms helps doctors monitor treatment progress and adjust care."
+    },
+
+    {
+      "id": 50,
+      "category": "care_team",
+      "question": "Who is involved in pituitary tumor care?",
+      "user_variations": [
+        "Who treats pituitary tumor patients?",
+        "What doctors handle pituitary tumors?",
+        "What specialists are in the care team?",
+        "Who manages pituitary tumor treatment?"
+      ],
+      "answer": "Care teams often include endocrinologists, neurosurgeons, neurologists, and oncologists."
+    }
+  ]
+}

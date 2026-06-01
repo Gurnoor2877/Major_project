@@ -1,0 +1,15 @@
+# Virtual environment
+Major_project/bin/
+Major_project/include/
+Major_project/lib/
+Major_project/share/
+Major_project/pyvenv.cfg
+Major_project/dataset_split/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large files / datasets (optional, but dataset_split is already ignored)
+# We will allow the best_model.pth if it's small enough, but generally ignore heavy data

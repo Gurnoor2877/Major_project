@@ -1,0 +1,644 @@
+{
+  "meningioma_faq": [
+    {
+      "id": 1,
+      "category": "diagnosis",
+      "question": "What is a meningioma?",
+      "user_variations": [
+        "What exactly is a meningioma?",
+        "Can you explain what a meningioma tumor is?",
+        "What does meningioma mean?",
+        "What kind of tumor is a meningioma?"
+      ],
+      "answer": "A meningioma is a tumor that grows in the protective layers covering the brain and spinal cord called the meninges. It usually grows slowly and presses on the brain instead of growing inside it."
+    },
+    {
+      "id": 2,
+      "category": "diagnosis",
+      "question": "Is a meningioma cancer?",
+      "user_variations": [
+        "Is meningioma a cancer?",
+        "Are meningiomas malignant?",
+        "Is meningioma dangerous?",
+        "Can meningioma become cancer?"
+      ],
+      "answer": "Most meningiomas are not cancerous. Around 90 percent are benign and grow slowly, but they can still cause symptoms if they press on important parts of the brain."
+    },
+    {
+      "id": 3,
+      "category": "diagnosis",
+      "question": "How do doctors detect a meningioma?",
+      "user_variations": [
+        "How is meningioma diagnosed?",
+        "What test detects meningioma?",
+        "How do doctors check for meningioma?",
+        "How do they find brain tumors like meningioma?"
+      ],
+      "answer": "Doctors usually detect meningiomas using brain imaging tests such as MRI scans, which provide detailed pictures of the brain and reveal the size and location of the tumor."
+    },
+    {
+      "id": 4,
+      "category": "diagnosis",
+      "question": "Why is contrast dye used in MRI?",
+      "user_variations": [
+        "Why do doctors inject dye during MRI?",
+        "What does MRI contrast dye do?",
+        "Why is gadolinium used in MRI scans?",
+        "Why do MRI scans use contrast?"
+      ],
+      "answer": "Contrast dye helps the tumor appear more clearly on MRI images. It highlights the tumor and allows doctors to see its boundaries and characteristics more easily."
+    },
+    {
+      "id": 5,
+      "category": "diagnosis",
+      "question": "When is a CT scan used instead of MRI?",
+      "user_variations": [
+        "Why would a CT scan be used for brain tumors?",
+        "When do doctors use CT scan instead of MRI?",
+        "What does CT scan show in meningioma?",
+        "Why choose CT scan for brain imaging?"
+      ],
+      "answer": "CT scans are useful for examining the skull bones or detecting calcium deposits in the tumor. They may also be used when MRI cannot be performed."
+    },
+    {
+      "id": 6,
+      "category": "diagnosis",
+      "question": "Can a meningioma be found accidentally?",
+      "user_variations": [
+        "Can meningioma be found by accident?",
+        "Can someone have meningioma without knowing?",
+        "Can meningioma show up during other scans?",
+        "Can doctors discover meningioma randomly?"
+      ],
+      "answer": "Yes. Many meningiomas are found incidentally during brain scans done for unrelated reasons such as headaches or head injuries."
+    },
+    {
+      "id": 7,
+      "category": "diagnosis",
+      "question": "Is a biopsy always needed for meningioma?",
+      "user_variations": [
+        "Do doctors always take a biopsy?",
+        "Is biopsy required for meningioma diagnosis?",
+        "Can meningioma be diagnosed without biopsy?",
+        "Do surgeons confirm meningioma after surgery?"
+      ],
+      "answer": "A biopsy is not always required before treatment. If imaging strongly suggests meningioma, doctors may monitor or remove it surgically. Tissue analysis is often done after surgery."
+    },
+    {
+      "id": 8,
+      "category": "diagnosis",
+      "question": "What are the grades of meningioma?",
+      "user_variations": [
+        "What are Grade 1, 2, and 3 meningiomas?",
+        "How many types of meningioma are there?",
+        "What does tumor grade mean?",
+        "What are the stages of meningioma?"
+      ],
+      "answer": "Meningiomas are classified into three grades. Grade 1 tumors grow slowly and are most common. Grade 2 tumors grow faster and may recur. Grade 3 tumors are rare but aggressive."
+    },
+    {
+      "id": 9,
+      "category": "diagnosis",
+      "question": "Why do doctors check blood vessels before surgery?",
+      "user_variations": [
+        "Why check tumor blood supply?",
+        "What is angiography before brain surgery?",
+        "Why do surgeons examine blood vessels first?",
+        "Do brain tumors have blood supply?"
+      ],
+      "answer": "Doctors sometimes check blood vessels feeding the tumor to plan surgery and reduce bleeding risks."
+    },
+    {
+      "id": 10,
+      "category": "care_team",
+      "question": "Which doctors treat meningioma?",
+      "user_variations": [
+        "What doctors treat brain tumors?",
+        "Who treats meningioma?",
+        "What specialists handle meningioma?",
+        "What doctors are involved in treatment?"
+      ],
+      "answer": "Treatment often involves neurosurgeons, neurologists, radiation oncologists, radiologists, and rehabilitation specialists."
+    },
+
+    {
+      "id": 11,
+      "category": "symptoms",
+      "question": "Do all meningiomas cause symptoms?",
+      "user_variations": [
+        "Do meningiomas always show symptoms?",
+        "Can meningioma exist without symptoms?",
+        "Can someone have meningioma and feel normal?",
+        "Are symptoms always present with meningioma?"
+      ],
+      "answer": "No. Many meningiomas grow slowly and may not cause symptoms for years. Symptoms usually appear when the tumor presses on brain tissue."
+    },
+
+    {
+      "id": 12,
+      "category": "symptoms",
+      "question": "What symptoms can meningioma cause?",
+      "user_variations": [
+        "What are signs of meningioma?",
+        "How does meningioma affect the body?",
+        "What symptoms should I watch for?",
+        "What problems can meningioma cause?"
+      ],
+      "answer": "Symptoms may include headaches, seizures, vision problems, weakness in limbs, memory issues, or balance difficulties."
+    },
+
+    {
+      "id": 13,
+      "category": "symptoms",
+      "question": "Can meningioma cause vision problems?",
+      "user_variations": [
+        "Can brain tumors affect eyesight?",
+        "Does meningioma cause blurry vision?",
+        "Why does meningioma affect vision?",
+        "Can meningioma damage optic nerves?"
+      ],
+      "answer": "Yes. If the tumor presses on optic nerves, it may cause blurred vision, double vision, or loss of part of the visual field."
+    },
+
+    {
+      "id": 14,
+      "category": "symptoms",
+      "question": "Can meningioma affect smell?",
+      "user_variations": [
+        "Can meningioma cause loss of smell?",
+        "Why can't I smell with a brain tumor?",
+        "Does meningioma affect olfactory nerves?",
+        "Can brain tumors reduce smell?"
+      ],
+      "answer": "Tumors near the front of the brain may press on smell-related nerves and cause partial or complete loss of smell."
+    },
+
+    {
+      "id": 15,
+      "category": "symptoms",
+      "question": "Can meningiomas cause seizures?",
+      "user_variations": [
+        "Can brain tumors trigger seizures?",
+        "Does meningioma cause epilepsy?",
+        "Why do meningioma patients get seizures?",
+        "Are seizures common with brain tumors?"
+      ],
+      "answer": "Yes. If the tumor irritates the brain cortex it may trigger seizures. Anti-seizure medications are often prescribed."
+    },
+
+    {
+      "id": 16,
+      "category": "symptoms",
+      "question": "Can meningioma cause hearing loss?",
+      "user_variations": [
+        "Can brain tumors affect hearing?",
+        "Does meningioma cause ringing in ears?",
+        "Can meningioma make you dizzy?",
+        "Can hearing problems be related to brain tumor?"
+      ],
+      "answer": "Tumors near certain cranial nerves may cause hearing loss, ringing in the ears, or balance problems."
+    },
+
+    {
+      "id": 17,
+      "category": "precautions",
+      "question": "Can someone drive if they have seizures?",
+      "user_variations": [
+        "Is it safe to drive after seizures?",
+        "Can meningioma patients drive?",
+        "Are seizure patients allowed to drive?",
+        "When can someone drive after seizures?"
+      ],
+      "answer": "Driving is usually restricted until seizures are controlled and a doctor confirms it is safe."
+    },
+
+    {
+      "id": 18,
+      "category": "precautions",
+      "question": "Should heavy lifting be avoided?",
+      "user_variations": [
+        "Can meningioma patients lift heavy objects?",
+        "Is heavy exercise safe with brain tumors?",
+        "Should patients avoid straining?",
+        "Does lifting increase brain pressure?"
+      ],
+      "answer": "Heavy lifting can increase pressure inside the skull, so doctors often advise avoiding strenuous activity."
+    },
+
+    {
+      "id": 19,
+      "category": "mental_health",
+      "question": "What is scanxiety?",
+      "user_variations": [
+        "Why do people feel anxious before scans?",
+        "What does scanxiety mean?",
+        "Why are patients stressed before MRI results?",
+        "What is scan related anxiety?"
+      ],
+      "answer": "Scanxiety refers to anxiety patients feel when waiting for scan results or undergoing regular monitoring scans."
+    },
+
+    {
+      "id": 20,
+      "category": "symptoms",
+      "question": "Can pregnancy affect meningioma?",
+      "user_variations": [
+        "Do meningiomas grow during pregnancy?",
+        "Can hormones affect meningioma?",
+        "Does pregnancy make brain tumors grow?",
+        "Are meningiomas hormone sensitive?"
+      ],
+      "answer": "Some meningiomas respond to hormones, and pregnancy may temporarily increase their growth due to hormonal changes."
+    },
+
+    {
+      "id": 21,
+      "category": "diet",
+      "question": "Is there a special diet for meningioma?",
+      "user_variations": [
+        "What diet helps brain tumor patients?",
+        "Should meningioma patients follow special diet?",
+        "Is there food that helps meningioma?",
+        "What should meningioma patients eat?"
+      ],
+      "answer": "There is no specific diet that cures meningioma. A balanced diet with fruits, vegetables, whole grains, and healthy fats is recommended."
+    },
+
+    {
+      "id": 22,
+      "category": "diet",
+      "question": "Why are vitamin D and calcium important?",
+      "user_variations": [
+        "Why take calcium after brain tumor treatment?",
+        "Do steroids weaken bones?",
+        "Why do doctors recommend vitamin D?",
+        "Is calcium important for recovery?"
+      ],
+      "answer": "Steroid medications may weaken bones. Vitamin D and calcium help maintain strong bones."
+    },
+
+    {
+      "id": 23,
+      "category": "medication",
+      "question": "What medicine reduces brain swelling?",
+      "user_variations": [
+        "What drugs reduce brain swelling?",
+        "Why do doctors give steroids?",
+        "What is dexamethasone used for?",
+        "How is brain swelling treated?"
+      ],
+      "answer": "Doctors commonly prescribe steroids such as dexamethasone to reduce swelling around the tumor."
+    },
+
+    {
+      "id": 24,
+      "category": "medication",
+      "question": "What are steroid side effects?",
+      "user_variations": [
+        "Do steroids cause weight gain?",
+        "What side effects does dexamethasone cause?",
+        "Can steroids affect sleep?",
+        "Are steroid medications harmful?"
+      ],
+      "answer": "Possible side effects include weight gain, mood changes, sleep problems, increased appetite, and high blood sugar."
+    },
+
+    {
+      "id": 25,
+      "category": "medication",
+      "question": "What medicines prevent seizures?",
+      "user_variations": [
+        "What drugs control seizures?",
+        "Why take anti seizure medication?",
+        "What medicine stops seizures?",
+        "Do brain tumor patients need seizure medicine?"
+      ],
+      "answer": "Anti seizure medications such as levetiracetam help stabilize brain activity and prevent seizures."
+    },
+
+    {
+      "id": 26,
+      "category": "treatment",
+      "question": "Is chemotherapy used for meningioma?",
+      "user_variations": [
+        "Do meningioma patients need chemotherapy?",
+        "Is chemo used for brain tumors?",
+        "Can chemotherapy treat meningioma?",
+        "Why isn't chemo common for meningioma?"
+      ],
+      "answer": "Chemotherapy is rarely used. Most meningiomas are treated with surgery or radiation therapy."
+    },
+
+    {
+      "id": 27,
+      "category": "treatment",
+      "question": "What is hydroxyurea?",
+      "user_variations": [
+        "What does hydroxyurea treat?",
+        "Is hydroxyurea used for brain tumors?",
+        "Why do doctors prescribe hydroxyurea?",
+        "Does hydroxyurea stop tumor growth?"
+      ],
+      "answer": "Hydroxyurea is a medication sometimes used to slow tumor growth when surgery or radiation is not possible."
+    },
+
+    {
+      "id": 28,
+      "category": "medication",
+      "question": "Can birth control pills affect meningioma?",
+      "user_variations": [
+        "Do hormones affect meningioma?",
+        "Is birth control safe with meningioma?",
+        "Can contraceptive pills grow tumors?",
+        "Do hormones impact brain tumors?"
+      ],
+      "answer": "Some meningiomas are hormone sensitive, so patients should discuss hormonal medications with their doctor."
+    },
+
+    {
+      "id": 29,
+      "category": "diet",
+      "question": "Should salt intake be reduced?",
+      "user_variations": [
+        "Is salt bad for brain swelling?",
+        "Should meningioma patients avoid salt?",
+        "Does salt increase fluid retention?",
+        "Can sodium worsen swelling?"
+      ],
+      "answer": "High salt intake may increase fluid retention, which can worsen swelling, especially when taking steroids."
+    },
+
+    {
+      "id": 30,
+      "category": "diet",
+      "question": "Is green tea beneficial?",
+      "user_variations": [
+        "Does green tea help brain health?",
+        "Can green tea fight tumors?",
+        "Is green tea good for brain tumor patients?",
+        "Are antioxidants helpful?"
+      ],
+      "answer": "Green tea contains antioxidants that support general health, but it cannot cure or treat meningioma."
+    },
+
+    {
+      "id": 31,
+      "category": "medication",
+      "question": "Why are stomach protection medicines given?",
+      "user_variations": [
+        "Why take stomach medicine with steroids?",
+        "Do steroids harm the stomach?",
+        "Why prescribe acid reducing drugs?",
+        "Do steroids cause ulcers?"
+      ],
+      "answer": "Steroids can irritate the stomach lining, so doctors sometimes prescribe medicines to reduce stomach acid."
+    },
+
+    {
+      "id": 32,
+      "category": "diet",
+      "question": "Are omega 3 fatty acids helpful?",
+      "user_variations": [
+        "Is fish oil good for brain health?",
+        "Do omega 3 supplements help brain tumors?",
+        "Should meningioma patients take omega 3?",
+        "Is omega 3 anti inflammatory?"
+      ],
+      "answer": "Omega 3 fatty acids support brain health and reduce inflammation but they do not treat tumors."
+    },
+
+    {
+      "id": 33,
+      "category": "diet",
+      "question": "Should sugar intake be limited?",
+      "user_variations": [
+        "Is sugar bad during treatment?",
+        "Does sugar worsen steroid effects?",
+        "Should brain tumor patients avoid sweets?",
+        "Does sugar increase inflammation?"
+      ],
+      "answer": "High sugar intake may worsen steroid side effects such as high blood sugar and weight gain."
+    },
+
+    {
+      "id": 34,
+      "category": "lifestyle",
+      "question": "Can alcohol be consumed during treatment?",
+      "user_variations": [
+        "Is alcohol safe with brain tumor medicines?",
+        "Can meningioma patients drink alcohol?",
+        "Does alcohol increase seizure risk?",
+        "Should alcohol be avoided during treatment?"
+      ],
+      "answer": "Alcohol may interact with medications and increase seizure risk, so patients should consult their doctor before drinking."
+    },
+
+    {
+      "id": 35,
+      "category": "medication",
+      "question": "Are herbal supplements safe?",
+      "user_variations": [
+        "Can supplements interfere with surgery?",
+        "Is herbal medicine safe with brain tumors?",
+        "Do supplements increase bleeding risk?",
+        "Should patients stop herbal supplements before surgery?"
+      ],
+      "answer": "Some herbal supplements may thin the blood and increase bleeding risk. Patients should inform their doctor about any supplements they take."
+    },
+
+    {
+      "id": 36,
+      "category": "treatment",
+      "question": "What if the tumor is small and not causing symptoms?",
+      "user_variations": [
+        "Do small meningiomas need treatment?",
+        "What is watchful waiting?",
+        "Can doctors monitor tumors instead of surgery?",
+        "Is it safe to wait before treatment?"
+      ],
+      "answer": "Doctors may monitor the tumor with regular scans instead of immediate treatment. This approach is called watchful waiting."
+    },
+
+    {
+      "id": 37,
+      "category": "recovery",
+      "question": "How long does recovery take after surgery?",
+      "user_variations": [
+        "How long is brain surgery recovery?",
+        "How many weeks to recover from meningioma surgery?",
+        "What is recovery time after brain tumor surgery?",
+        "How long before normal activities return?"
+      ],
+      "answer": "Initial recovery usually takes 4 to 8 weeks, but full recovery may take several months."
+    },
+
+    {
+      "id": 38,
+      "category": "recovery",
+      "question": "When can someone fly after brain surgery?",
+      "user_variations": [
+        "Is flying safe after brain surgery?",
+        "How soon can patients travel by plane?",
+        "Can you fly after tumor removal?",
+        "Do doctors restrict flying after surgery?"
+      ],
+      "answer": "Doctors usually recommend waiting around 4 to 6 weeks before flying."
+    },
+
+    {
+      "id": 39,
+      "category": "lifestyle",
+      "question": "Is exercise allowed after treatment?",
+      "user_variations": [
+        "Can meningioma patients exercise?",
+        "Is yoga safe after brain surgery?",
+        "What activities are safe during recovery?",
+        "Can patients do physical activity?"
+      ],
+      "answer": "Light exercise such as walking is usually recommended, but strenuous activities should be avoided early in recovery."
+    },
+
+    {
+      "id": 40,
+      "category": "recovery",
+      "question": "What does the new normal mean after treatment?",
+      "user_variations": [
+        "Why do patients feel different after treatment?",
+        "What changes after brain tumor treatment?",
+        "What is life like after meningioma surgery?",
+        "Do patients feel normal after recovery?"
+      ],
+      "answer": "Some patients may experience fatigue or reduced energy after treatment and may need to adjust daily routines."
+    },
+
+    {
+      "id": 41,
+      "category": "recovery",
+      "question": "How can fatigue after treatment be managed?",
+      "user_variations": [
+        "Why am I tired after brain surgery?",
+        "How do patients manage fatigue?",
+        "Is fatigue common after treatment?",
+        "How can energy levels improve?"
+      ],
+      "answer": "Fatigue can be managed with proper rest, pacing daily activities, and gradually increasing physical activity."
+    },
+
+    {
+      "id": 42,
+      "category": "recovery",
+      "question": "When is it safe to use hair dye after surgery?",
+      "user_variations": [
+        "Can I dye my hair after brain surgery?",
+        "When can hair products be used?",
+        "Is hair dye safe after scalp surgery?",
+        "How long should patients wait before hair coloring?"
+      ],
+      "answer": "Hair dye should only be used after the surgical incision has fully healed, usually after about six weeks."
+    },
+
+    {
+      "id": 43,
+      "category": "treatment",
+      "question": "When is radiation therapy used?",
+      "user_variations": [
+        "Why do doctors recommend radiation therapy?",
+        "Is radiation used after surgery?",
+        "When do brain tumor patients need radiation?",
+        "What does radiation therapy do?"
+      ],
+      "answer": "Radiation therapy may be used when tumors cannot be fully removed or if they grow back."
+    },
+
+    {
+      "id": 44,
+      "category": "treatment",
+      "question": "What is Gamma Knife treatment?",
+      "user_variations": [
+        "Is Gamma Knife surgery?",
+        "How does Gamma Knife work?",
+        "What is radiosurgery?",
+        "Is Gamma Knife safe for brain tumors?"
+      ],
+      "answer": "Gamma Knife is a highly precise radiation treatment that targets tumors without making surgical cuts."
+    },
+
+    {
+      "id": 45,
+      "category": "insurance",
+      "question": "Are brain scans covered by insurance?",
+      "user_variations": [
+        "Does insurance pay for MRI scans?",
+        "Are brain tumor treatments covered?",
+        "Do I need approval for MRI?",
+        "Will insurance cover brain imaging?"
+      ],
+      "answer": "In many healthcare systems brain scans and treatments are covered, though prior authorization may be required."
+    },
+
+    {
+      "id": 46,
+      "category": "monitoring",
+      "question": "Should symptoms be tracked at home?",
+      "user_variations": [
+        "Should I keep a symptom journal?",
+        "Is tracking headaches useful?",
+        "How can patients monitor symptoms?",
+        "Why record symptoms daily?"
+      ],
+      "answer": "Tracking symptoms such as headaches or seizures helps doctors monitor the condition and adjust treatment."
+    },
+
+    {
+      "id": 47,
+      "category": "general",
+      "question": "Do mobile phones cause meningioma?",
+      "user_variations": [
+        "Do phones cause brain tumors?",
+        "Is mobile radiation harmful?",
+        "Are phones linked to meningioma?",
+        "Does phone use increase tumor risk?"
+      ],
+      "answer": "Current research has not found strong evidence linking mobile phone use to meningioma."
+    },
+
+    {
+      "id": 48,
+      "category": "diagnosis",
+      "question": "When should an eye specialist be consulted?",
+      "user_variations": [
+        "Should I see an eye doctor for vision problems?",
+        "Who treats vision issues from brain tumors?",
+        "What is a neuro ophthalmologist?",
+        "When should patients see eye specialists?"
+      ],
+      "answer": "If the tumor affects vision, patients may be referred to a neuro ophthalmologist who specializes in vision problems related to the brain."
+    },
+
+    {
+      "id": 49,
+      "category": "treatment",
+      "question": "Can meningiomas come back after treatment?",
+      "user_variations": [
+        "Can meningioma recur?",
+        "Do brain tumors grow again?",
+        "Is recurrence common?",
+        "Can tumors return after surgery?"
+      ],
+      "answer": "Yes, meningiomas can sometimes return after treatment, especially if they were not completely removed."
+    },
+
+    {
+      "id": 50,
+      "category": "care_team",
+      "question": "Who is involved in the care team?",
+      "user_variations": [
+        "Who treats meningioma patients?",
+        "What specialists are on the care team?",
+        "Which doctors handle brain tumor treatment?",
+        "What medical team manages meningioma?"
+      ],
+      "answer": "The care team usually includes neurosurgeons, neurologists, radiation oncologists, radiologists, and rehabilitation specialists such as physical therapists."
+    }
+  ]
+}

@@ -1,0 +1,643 @@
+{
+  "glioma_faq": [
+    {
+      "id": 1,
+      "category": "diagnosis",
+      "question": "What is a glioma tumor?",
+      "user_variations": [
+        "What exactly is a glioma?",
+        "What kind of brain tumor is glioma?",
+        "What does glioma mean?",
+        "Can you explain what glioma is?"
+      ],
+      "answer": "A glioma is a type of tumor that develops from glial cells, which support and protect nerve cells in the brain and spinal cord."
+    },
+    {
+      "id": 2,
+      "category": "diagnosis",
+      "question": "Is glioma cancer?",
+      "user_variations": [
+        "Is glioma a cancer?",
+        "Are gliomas malignant tumors?",
+        "Is glioma life threatening?",
+        "Is glioma considered brain cancer?"
+      ],
+      "answer": "Some gliomas are cancerous while others grow slowly. Doctors classify gliomas by grade depending on how aggressive the tumor cells appear."
+    },
+    {
+      "id": 3,
+      "category": "diagnosis",
+      "question": "How do doctors diagnose glioma?",
+      "user_variations": [
+        "How is glioma detected?",
+        "What test finds glioma?",
+        "How do doctors check for glioma?",
+        "How do they confirm glioma?"
+      ],
+      "answer": "Doctors usually diagnose glioma using brain imaging such as MRI scans, which show detailed images of the brain."
+    },
+    {
+      "id": 4,
+      "category": "diagnosis",
+      "question": "What causes glioma?",
+      "user_variations": [
+        "Why do people get glioma?",
+        "What causes glioma tumors?",
+        "What leads to glioma?",
+        "What increases glioma risk?"
+      ],
+      "answer": "The exact cause is often unknown, but risk factors may include genetic conditions and previous exposure to radiation."
+    },
+    {
+      "id": 5,
+      "category": "diagnosis",
+      "question": "What are the types of glioma?",
+      "user_variations": [
+        "How many types of glioma exist?",
+        "What are different glioma tumors?",
+        "What are astrocytoma and oligodendroglioma?",
+        "What types of glioma are there?"
+      ],
+      "answer": "Common types include astrocytoma, oligodendroglioma, and ependymoma. These are named after the glial cells where the tumor begins."
+    },
+    {
+      "id": 6,
+      "category": "diagnosis",
+      "question": "What is glioblastoma?",
+      "user_variations": [
+        "What does GBM mean?",
+        "Is glioblastoma a glioma?",
+        "Why is glioblastoma aggressive?",
+        "What is glioblastoma brain cancer?"
+      ],
+      "answer": "Glioblastoma is the most aggressive form of glioma. It grows quickly and usually requires surgery, radiation therapy, and chemotherapy."
+    },
+    {
+      "id": 7,
+      "category": "symptoms",
+      "question": "What symptoms can glioma cause?",
+      "user_variations": [
+        "What are signs of glioma?",
+        "What symptoms do glioma patients have?",
+        "How does glioma affect the body?",
+        "What problems does glioma cause?"
+      ],
+      "answer": "Symptoms can include headaches, seizures, memory problems, weakness in limbs, vision issues, and difficulty speaking."
+    },
+    {
+      "id": 8,
+      "category": "symptoms",
+      "question": "Can glioma cause headaches?",
+      "user_variations": [
+        "Do brain tumors cause headaches?",
+        "Why do glioma patients get headaches?",
+        "Are headaches common with glioma?",
+        "Can tumors cause constant headaches?"
+      ],
+      "answer": "Yes. Gliomas can increase pressure inside the skull or irritate brain tissue, leading to persistent headaches."
+    },
+    {
+      "id": 9,
+      "category": "symptoms",
+      "question": "Can glioma cause seizures?",
+      "user_variations": [
+        "Do glioma patients get seizures?",
+        "Can brain tumors trigger seizures?",
+        "Why does glioma cause seizures?",
+        "Are seizures common in glioma?"
+      ],
+      "answer": "Yes. Gliomas can disrupt electrical activity in the brain, which may trigger seizures."
+    },
+    {
+      "id": 10,
+      "category": "symptoms",
+      "question": "Can glioma affect memory or thinking?",
+      "user_variations": [
+        "Does glioma affect memory?",
+        "Can brain tumors cause confusion?",
+        "Why does glioma affect thinking?",
+        "Can glioma cause cognitive problems?"
+      ],
+      "answer": "If the tumor affects areas responsible for thinking or memory, it may cause confusion, memory loss, or difficulty concentrating."
+    },
+
+    {
+      "id": 11,
+      "category": "symptoms",
+      "question": "Can glioma cause weakness in arms or legs?",
+      "user_variations": [
+        "Why do brain tumors cause weakness?",
+        "Can glioma affect movement?",
+        "Does glioma cause muscle weakness?",
+        "Why do limbs feel weak with brain tumors?"
+      ],
+      "answer": "If the tumor presses on motor areas of the brain, it can cause weakness or difficulty moving arms or legs."
+    },
+    {
+      "id": 12,
+      "category": "symptoms",
+      "question": "Can glioma affect vision?",
+      "user_variations": [
+        "Can brain tumors cause vision problems?",
+        "Why does glioma affect eyesight?",
+        "Can glioma cause blurry vision?",
+        "Do brain tumors affect optic nerves?"
+      ],
+      "answer": "Yes. Tumors located near vision centers or optic nerves may cause blurry vision or visual field loss."
+    },
+
+    {
+      "id": 13,
+      "category": "diagnosis",
+      "question": "Is MRI the best scan for glioma?",
+      "user_variations": [
+        "What scan detects glioma best?",
+        "Do doctors use MRI for glioma?",
+        "Is MRI used for brain tumors?",
+        "What scan finds glioma tumors?"
+      ],
+      "answer": "MRI scans are the most common and detailed imaging method used to detect gliomas."
+    },
+
+    {
+      "id": 14,
+      "category": "diagnosis",
+      "question": "Is a biopsy needed for glioma?",
+      "user_variations": [
+        "Do doctors take biopsy for glioma?",
+        "How is glioma confirmed?",
+        "Is biopsy required for brain tumors?",
+        "Do surgeons analyze tumor tissue?"
+      ],
+      "answer": "A biopsy or tumor tissue sample helps doctors determine the tumor type and grade."
+    },
+
+    {
+      "id": 15,
+      "category": "diagnosis",
+      "question": "What are glioma grades?",
+      "user_variations": [
+        "What are grade 1 2 3 4 gliomas?",
+        "How are gliomas classified?",
+        "What does tumor grade mean?",
+        "Why do doctors grade tumors?"
+      ],
+      "answer": "Gliomas are graded from 1 to 4 based on how aggressive the tumor cells appear under a microscope."
+    },
+
+    {
+      "id": 16,
+      "category": "treatment",
+      "question": "How is glioma treated?",
+      "user_variations": [
+        "What treatments exist for glioma?",
+        "How do doctors treat glioma?",
+        "What therapy is used for brain tumors?",
+        "What are treatment options for glioma?"
+      ],
+      "answer": "Treatment may include surgery, radiation therapy, chemotherapy, or targeted therapies."
+    },
+
+    {
+      "id": 17,
+      "category": "treatment",
+      "question": "Is surgery used for glioma?",
+      "user_variations": [
+        "Do doctors remove glioma with surgery?",
+        "Is brain surgery needed for glioma?",
+        "Can surgeons remove glioma tumors?",
+        "How is glioma surgically treated?"
+      ],
+      "answer": "Surgery is often the first treatment when possible to remove as much of the tumor as safely possible."
+    },
+
+    {
+      "id": 18,
+      "category": "treatment",
+      "question": "Is radiation therapy used for glioma?",
+      "user_variations": [
+        "Do glioma patients need radiation?",
+        "Why is radiation used for brain tumors?",
+        "Does radiation kill glioma cells?",
+        "When do doctors recommend radiation?"
+      ],
+      "answer": "Radiation therapy uses high energy beams to destroy tumor cells and slow tumor growth."
+    },
+
+    {
+      "id": 19,
+      "category": "treatment",
+      "question": "Is chemotherapy used for glioma?",
+      "user_variations": [
+        "Do glioma patients get chemotherapy?",
+        "What chemo drugs treat glioma?",
+        "Is chemo common for brain tumors?",
+        "Why do doctors give chemo for glioma?"
+      ],
+      "answer": "Chemotherapy drugs such as temozolomide are commonly used to treat certain gliomas."
+    },
+
+    {
+      "id": 20,
+      "category": "treatment",
+      "question": "What is temozolomide?",
+      "user_variations": [
+        "What drug treats glioblastoma?",
+        "What is temozolomide used for?",
+        "Is temozolomide chemotherapy?",
+        "Why do doctors prescribe temozolomide?"
+      ],
+      "answer": "Temozolomide is a chemotherapy drug commonly used to treat aggressive gliomas such as glioblastoma."
+    },
+
+    {
+      "id": 21,
+      "category": "symptoms",
+      "question": "Can glioma cause personality changes?",
+      "user_variations": [
+        "Can brain tumors affect personality?",
+        "Why do glioma patients behave differently?",
+        "Can tumors cause mood changes?",
+        "Do brain tumors affect behavior?"
+      ],
+      "answer": "Tumors in the frontal lobe may affect personality, behavior, or emotional control."
+    },
+
+    {
+      "id": 22,
+      "category": "symptoms",
+      "question": "Can glioma affect speech?",
+      "user_variations": [
+        "Why do brain tumors affect speaking?",
+        "Can glioma cause speech problems?",
+        "Does glioma affect language?",
+        "Why do patients struggle to speak?"
+      ],
+      "answer": "If the tumor affects language areas of the brain, patients may have difficulty speaking or understanding speech."
+    },
+
+    {
+      "id": 23,
+      "category": "medication",
+      "question": "What drugs reduce brain swelling?",
+      "user_variations": [
+        "Why do doctors give steroids for brain tumors?",
+        "What medicine reduces swelling?",
+        "What is dexamethasone used for?",
+        "How is brain swelling treated?"
+      ],
+      "answer": "Steroids such as dexamethasone are commonly used to reduce swelling around brain tumors."
+    },
+
+    {
+      "id": 24,
+      "category": "medication",
+      "question": "What medicines prevent seizures?",
+      "user_variations": [
+        "What drugs control seizures?",
+        "Do glioma patients need seizure medicine?",
+        "What stops seizures?",
+        "Why take anti seizure drugs?"
+      ],
+      "answer": "Anti seizure medications help control abnormal brain activity and prevent seizures."
+    },
+
+    {
+      "id": 25,
+      "category": "diet",
+      "question": "Is there a special diet for glioma?",
+      "user_variations": [
+        "What should glioma patients eat?",
+        "Is there diet for brain tumors?",
+        "Does food affect glioma?",
+        "Can diet help brain tumor patients?"
+      ],
+      "answer": "There is no specific diet that cures glioma, but a balanced diet supports overall health during treatment."
+    },
+
+    {
+      "id": 26,
+      "category": "diet",
+      "question": "Should glioma patients avoid sugar?",
+      "user_variations": [
+        "Is sugar bad for brain tumors?",
+        "Does sugar feed cancer?",
+        "Should glioma patients reduce sweets?",
+        "Is high sugar harmful during treatment?"
+      ],
+      "answer": "High sugar intake may worsen certain treatment side effects and should be limited."
+    },
+
+    {
+      "id": 27,
+      "category": "lifestyle",
+      "question": "Can glioma patients exercise?",
+      "user_variations": [
+        "Is exercise safe with brain tumors?",
+        "Can glioma patients stay active?",
+        "What exercise is safe?",
+        "Should patients rest or exercise?"
+      ],
+      "answer": "Light exercise such as walking is often recommended unless restricted by doctors."
+    },
+
+    {
+      "id": 28,
+      "category": "lifestyle",
+      "question": "Can glioma patients drive?",
+      "user_variations": [
+        "Can brain tumor patients drive?",
+        "Is driving allowed after seizures?",
+        "When can patients drive again?",
+        "Are seizures linked to driving restrictions?"
+      ],
+      "answer": "Driving may be restricted if seizures occur until doctors confirm it is safe."
+    },
+
+    {
+      "id": 29,
+      "category": "recovery",
+      "question": "How long is recovery after brain tumor surgery?",
+      "user_variations": [
+        "How long to recover from brain surgery?",
+        "How many weeks to recover from tumor removal?",
+        "When do patients feel normal?",
+        "How long is surgical recovery?"
+      ],
+      "answer": "Recovery may take several weeks to months depending on the surgery and patient condition."
+    },
+
+    {
+      "id": 30,
+      "category": "recovery",
+      "question": "Is fatigue common after treatment?",
+      "user_variations": [
+        "Why am I tired after treatment?",
+        "Do glioma patients feel exhausted?",
+        "Is fatigue normal after radiation?",
+        "How long does fatigue last?"
+      ],
+      "answer": "Fatigue is common after treatment and can be managed with rest and gradual activity."
+    },
+
+    {
+      "id": 31,
+      "category": "treatment",
+      "question": "Can glioma come back after treatment?",
+      "user_variations": [
+        "Can glioma recur?",
+        "Do brain tumors grow back?",
+        "Is recurrence common?",
+        "Can tumors return after surgery?"
+      ],
+      "answer": "Some gliomas may return after treatment, especially aggressive types."
+    },
+
+    {
+      "id": 32,
+      "category": "diagnosis",
+      "question": "Can glioma spread to other organs?",
+      "user_variations": [
+        "Does glioma metastasize?",
+        "Can brain tumors spread outside brain?",
+        "Does glioma spread in the body?",
+        "Do gliomas travel to other organs?"
+      ],
+      "answer": "Gliomas usually stay within the brain or spinal cord and rarely spread to other organs."
+    },
+
+    {
+      "id": 33,
+      "category": "diagnosis",
+      "question": "Who treats glioma?",
+      "user_variations": [
+        "What doctors treat glioma?",
+        "Who manages brain tumor patients?",
+        "Which specialist handles glioma?",
+        "What is the care team?"
+      ],
+      "answer": "Treatment usually involves neurosurgeons, neurologists, oncologists, and rehabilitation specialists."
+    },
+
+    {
+      "id": 34,
+      "category": "monitoring",
+      "question": "Do patients need regular brain scans?",
+      "user_variations": [
+        "How often do glioma patients get MRI?",
+        "Do doctors monitor tumors?",
+        "Why are follow up scans needed?",
+        "How is tumor growth tracked?"
+      ],
+      "answer": "Doctors monitor glioma patients with regular MRI scans to check for tumor growth or recurrence."
+    },
+
+    {
+      "id": 35,
+      "category": "mental_health",
+      "question": "What is scanxiety?",
+      "user_variations": [
+        "Why are patients anxious before scans?",
+        "What does scanxiety mean?",
+        "Why do scans cause stress?",
+        "Is anxiety common during follow ups?"
+      ],
+      "answer": "Scanxiety refers to the stress patients feel when waiting for scan results."
+    },
+
+    {
+      "id": 36,
+      "category": "general",
+      "question": "Do mobile phones cause glioma?",
+      "user_variations": [
+        "Do phones cause brain tumors?",
+        "Is phone radiation dangerous?",
+        "Are phones linked to glioma?",
+        "Does phone use increase tumor risk?"
+      ],
+      "answer": "Current research has not confirmed a direct link between mobile phone use and glioma."
+    },
+
+    {
+      "id": 37,
+      "category": "general",
+      "question": "Is glioma hereditary?",
+      "user_variations": [
+        "Does glioma run in families?",
+        "Can glioma be inherited?",
+        "Is brain cancer genetic?",
+        "Do genetics cause glioma?"
+      ],
+      "answer": "Most gliomas are not inherited, although certain rare genetic conditions may increase risk."
+    },
+
+    {
+      "id": 38,
+      "category": "lifestyle",
+      "question": "Can patients travel after treatment?",
+      "user_variations": [
+        "Is flying safe after brain surgery?",
+        "Can glioma patients travel?",
+        "When can patients fly again?",
+        "Are there travel restrictions?"
+      ],
+      "answer": "Patients should consult their doctor before traveling, especially soon after surgery."
+    },
+
+    {
+      "id": 39,
+      "category": "lifestyle",
+      "question": "Can patients return to work?",
+      "user_variations": [
+        "Can glioma patients work again?",
+        "When can patients go back to work?",
+        "Is working possible after brain tumor treatment?",
+        "Do patients return to normal life?"
+      ],
+      "answer": "Many patients return to work depending on recovery and treatment effects."
+    },
+
+    {
+      "id": 40,
+      "category": "recovery",
+      "question": "What rehabilitation helps glioma patients?",
+      "user_variations": [
+        "Do patients need physical therapy?",
+        "What rehab is needed after surgery?",
+        "Can therapy help recovery?",
+        "What helps regain strength?"
+      ],
+      "answer": "Physical therapy, occupational therapy, and speech therapy may help recovery."
+    },
+
+    {
+      "id": 41,
+      "category": "prognosis",
+      "question": "What affects glioma survival?",
+      "user_variations": [
+        "What affects glioma prognosis?",
+        "What determines survival rate?",
+        "Why do outcomes differ?",
+        "What factors influence survival?"
+      ],
+      "answer": "Survival depends on tumor type, grade, location, treatment response, and overall patient health."
+    },
+
+    {
+      "id": 42,
+      "category": "prognosis",
+      "question": "Are all gliomas aggressive?",
+      "user_variations": [
+        "Are all gliomas deadly?",
+        "Do all gliomas grow fast?",
+        "Are some gliomas slow growing?",
+        "Are low grade gliomas less dangerous?"
+      ],
+      "answer": "No. Some gliomas grow slowly and may remain stable for years."
+    },
+
+    {
+      "id": 43,
+      "category": "treatment",
+      "question": "What is targeted therapy?",
+      "user_variations": [
+        "What are targeted drugs?",
+        "Do targeted therapies treat glioma?",
+        "How do targeted cancer drugs work?",
+        "Are there modern treatments for glioma?"
+      ],
+      "answer": "Targeted therapies attack specific molecular features of tumor cells."
+    },
+
+    {
+      "id": 44,
+      "category": "treatment",
+      "question": "What is immunotherapy?",
+      "user_variations": [
+        "Can immunotherapy treat glioma?",
+        "How does immunotherapy work?",
+        "Does immune system fight tumors?",
+        "Are vaccines used for brain tumors?"
+      ],
+      "answer": "Immunotherapy aims to help the immune system recognize and attack tumor cells."
+    },
+
+    {
+      "id": 45,
+      "category": "diagnosis",
+      "question": "Can glioma be detected early?",
+      "user_variations": [
+        "Is early detection possible?",
+        "Can brain tumors be found early?",
+        "How early can glioma be diagnosed?",
+        "Do symptoms appear early?"
+      ],
+      "answer": "Gliomas are often detected after symptoms appear because routine screening for brain tumors is uncommon."
+    },
+
+    {
+      "id": 46,
+      "category": "monitoring",
+      "question": "Why are follow up visits important?",
+      "user_variations": [
+        "Why see doctor regularly?",
+        "Why are checkups needed?",
+        "Why are follow up MRIs done?",
+        "How do doctors monitor recovery?"
+      ],
+      "answer": "Follow up visits help doctors monitor recovery, detect recurrence early, and adjust treatment."
+    },
+
+    {
+      "id": 47,
+      "category": "mental_health",
+      "question": "Can glioma affect mental health?",
+      "user_variations": [
+        "Do brain tumors cause anxiety?",
+        "Can glioma cause depression?",
+        "Does cancer affect emotions?",
+        "Why do patients feel stressed?"
+      ],
+      "answer": "Living with a brain tumor can affect emotional wellbeing and psychological support may help."
+    },
+
+    {
+      "id": 48,
+      "category": "lifestyle",
+      "question": "Is smoking harmful for glioma patients?",
+      "user_variations": [
+        "Should glioma patients avoid smoking?",
+        "Does smoking worsen cancer?",
+        "Is smoking risky during treatment?",
+        "Does tobacco affect recovery?"
+      ],
+      "answer": "Smoking may negatively affect overall health and recovery during cancer treatment."
+    },
+
+    {
+      "id": 49,
+      "category": "diet",
+      "question": "Are supplements helpful for glioma?",
+      "user_variations": [
+        "Should glioma patients take vitamins?",
+        "Do supplements help brain tumors?",
+        "Are vitamins useful during treatment?",
+        "Can supplements improve recovery?"
+      ],
+      "answer": "Supplements may support nutrition but should only be taken after consulting doctors."
+    },
+
+    {
+      "id": 50,
+      "category": "care_team",
+      "question": "Who is involved in glioma care?",
+      "user_variations": [
+        "Who treats glioma patients?",
+        "What specialists handle glioma?",
+        "What doctors are on the care team?",
+        "Which medical team manages glioma?" 
+      ],
+      "answer": "Care teams often include neurosurgeons, neurologists, oncologists, radiologists, and rehabilitation specialists."
+    }
+  ]
+}
